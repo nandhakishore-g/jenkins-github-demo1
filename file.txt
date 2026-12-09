@@ -1,2 +1,3 @@
 welcome to my page
 checking the file
+checking now
